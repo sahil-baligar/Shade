@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'" />
+    <title>Shade input</title>
+    <style>
+        html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+        * { cursor: default !important; }
+        textarea {
+            box-sizing: border-box;
+            width: 100%;
+            height: 100%;
+            resize: none;
+            border: 1px solid #4aa3ff;
+            border-radius: 8px;
+            padding: 8px 10px;
+            background: #1d1f24;
+            color: #e8eaed;
+            font: 13px/1.4 "Segoe UI", system-ui, sans-serif;
+            outline: none;
+        }
+        textarea, textarea * { cursor: text !important; }
+    </style>
+</head>
+<body>
+    <textarea id="t" placeholder="Ask Shade… Enter to send · Shift+Enter newline · Esc to close"></textarea>
+    <script src="input.js"></script>
+</body>
+</html>

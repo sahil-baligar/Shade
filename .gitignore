@@ -1,0 +1,16 @@
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Private notes and meeting context
+PrivateContext*
+*.private.*
+settings.json
+
+# Logs and debug captures
+*.log
+debug.png
+screen-debug.jpg

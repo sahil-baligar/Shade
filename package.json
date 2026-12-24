@@ -1,0 +1,20 @@
+{
+  "name": "shade",
+  "productName": "Shade",
+  "version": "1.0.0",
+  "description": "Private meeting copilot overlay - invisible to screen share",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "dompurify": "^3.2.6",
+    "koffi": "^2.16.3",
+    "marked": "^15.0.12"
+  },
+  "devDependencies": {
+    "electron": "^37.2.0"
+  }
+}
